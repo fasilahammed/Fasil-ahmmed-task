@@ -13,7 +13,7 @@ A clean, modular Task Management API built with ASP.NET Core following Clean Arc
 
 | Username | Password  | Role  |
 |----------|-----------|-------|
-| john     | pass123   | User  |
+| fasil    | fasil123  | User  |
 | admin    | admin123  | Admin |
 
 ## API Flow
@@ -28,6 +28,7 @@ A clean, modular Task Management API built with ASP.NET Core following Clean Arc
 - **GET** `/api/tasks` - Get all tasks (Admin sees all, User sees own)
 - **POST** `/api/tasks` - Create a task
 - **PUT** `/api/tasks/{id}` - Update task (own tasks only)
+- **DELETE** `/api/tasks/{id}` - Delete task (own tasks only, cannot delete completed tasks)
 - **PATCH** `/api/tasks/{id}/complete` - Mark complete (Admin only)
 
 ## Architecture

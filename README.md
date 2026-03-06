@@ -7,7 +7,7 @@ A clean, modular Task Management API built with ASP.NET Core following Clean Arc
 1. Clone repo
 2. `cd src/TaskManagement.API`
 3. `dotnet run`
-4. Open `https://localhost:{port}/swagger`
+4. Open `https://localhost:5229/swagger`
 
 ## Test Users
 

@@ -13,6 +13,7 @@ builder.Services.AddInfrastructure();
 // Application Services
 builder.Services.AddScoped<ITaskService, TaskService>();
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IJwtService, JwtService>();
 
 // JWT Auth
 var jwtKey = builder.Configuration["Jwt:Key"]!;

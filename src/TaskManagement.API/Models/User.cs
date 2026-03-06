@@ -1,6 +1,6 @@
 namespace TaskManagement.API.Models;
 
-public class HardcodedUser
+public class User
 {
     public string UserId { get; set; } = string.Empty;
     public string Username { get; set; } = string.Empty;
